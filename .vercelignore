@@ -1,0 +1,10 @@
+**/node_modules
+**/dist
+**/__pycache__
+**/*.sqlite3*
+**/.env.local
+.venv
+Abrir-demonstracao.html
+backend/tests
+frontend/tests
+tests

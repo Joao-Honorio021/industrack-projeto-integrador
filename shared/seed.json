@@ -1,0 +1,1330 @@
+{
+ "sectors": [
+  {
+   "id": 1,
+   "name": "Usinagem"
+  },
+  {
+   "id": 2,
+   "name": "Conformação"
+  },
+  {
+   "id": 3,
+   "name": "Montagem"
+  }
+ ],
+ "lines": [
+  {
+   "id": 1,
+   "sector": 1,
+   "name": "Linha Alfa"
+  },
+  {
+   "id": 2,
+   "sector": 2,
+   "name": "Linha Beta"
+  },
+  {
+   "id": 3,
+   "sector": 3,
+   "name": "Linha Gama"
+  }
+ ],
+ "machines": [
+  {
+   "id": 1,
+   "code": "US-001",
+   "name": "Torno CNC",
+   "description": "Posto de usinagem da planta demonstrativa.",
+   "sector": 1,
+   "line": 1,
+   "active": true,
+   "online": true,
+   "created": 0,
+   "updated": 384
+  },
+  {
+   "id": 2,
+   "code": "US-002",
+   "name": "Centro de usinagem",
+   "description": "Posto de usinagem da planta demonstrativa.",
+   "sector": 1,
+   "line": 1,
+   "active": true,
+   "online": true,
+   "created": 0,
+   "updated": 447
+  },
+  {
+   "id": 3,
+   "code": "US-003",
+   "name": "Fresadora CNC",
+   "description": "Posto de usinagem da planta demonstrativa.",
+   "sector": 1,
+   "line": 1,
+   "active": true,
+   "online": true,
+   "created": 0,
+   "updated": 462
+  },
+  {
+   "id": 4,
+   "code": "US-004",
+   "name": "Retífica plana",
+   "description": "Posto de usinagem da planta demonstrativa.",
+   "sector": 1,
+   "line": 1,
+   "active": true,
+   "online": true,
+   "created": 0,
+   "updated": 338
+  },
+  {
+   "id": 5,
+   "code": "CF-005",
+   "name": "Prensa hidráulica",
+   "description": "Posto de conformação da planta demonstrativa.",
+   "sector": 2,
+   "line": 2,
+   "active": true,
+   "online": true,
+   "created": 0,
+   "updated": 433
+  },
+  {
+   "id": 6,
+   "code": "CF-006",
+   "name": "Dobradeira CNC",
+   "description": "Posto de conformação da planta demonstrativa.",
+   "sector": 2,
+   "line": 2,
+   "active": true,
+   "online": true,
+   "created": 0,
+   "updated": 465
+  },
+  {
+   "id": 7,
+   "code": "CF-007",
+   "name": "Calandra",
+   "description": "Posto de conformação da planta demonstrativa.",
+   "sector": 2,
+   "line": 2,
+   "active": true,
+   "online": true,
+   "created": 0,
+   "updated": 466
+  },
+  {
+   "id": 8,
+   "code": "CF-008",
+   "name": "Prensa excêntrica",
+   "description": "Posto de conformação da planta demonstrativa.",
+   "sector": 2,
+   "line": 2,
+   "active": true,
+   "online": true,
+   "created": 0,
+   "updated": 465
+  },
+  {
+   "id": 9,
+   "code": "MT-009",
+   "name": "Célula de montagem",
+   "description": "Posto de montagem da planta demonstrativa.",
+   "sector": 3,
+   "line": 3,
+   "active": true,
+   "online": true,
+   "created": 0,
+   "updated": 431
+  },
+  {
+   "id": 10,
+   "code": "MT-010",
+   "name": "Parafusadeira automática",
+   "description": "Posto de montagem da planta demonstrativa.",
+   "sector": 3,
+   "line": 3,
+   "active": true,
+   "online": true,
+   "created": 0,
+   "updated": 434
+  },
+  {
+   "id": 11,
+   "code": "MT-011",
+   "name": "Bancada de testes",
+   "description": "Posto de montagem da planta demonstrativa.",
+   "sector": 3,
+   "line": 3,
+   "active": true,
+   "online": true,
+   "created": 0,
+   "updated": 470
+  },
+  {
+   "id": 12,
+   "code": "MT-012",
+   "name": "Embaladora",
+   "description": "Posto de montagem da planta demonstrativa.",
+   "sector": 3,
+   "line": 3,
+   "active": true,
+   "online": true,
+   "created": 0,
+   "updated": 471
+  }
+ ],
+ "events": [
+  {
+   "id": 1,
+   "machine": 1,
+   "state": "production",
+   "start": 0,
+   "end": 38,
+   "origin": "Sensor simulado",
+   "reason": "",
+   "sector": 1
+  },
+  {
+   "id": 2,
+   "machine": 1,
+   "state": "setup",
+   "start": 38,
+   "end": 51,
+   "origin": "Sensor simulado",
+   "reason": "",
+   "sector": 1
+  },
+  {
+   "id": 3,
+   "machine": 1,
+   "state": "production",
+   "start": 51,
+   "end": 115,
+   "origin": "Sensor simulado",
+   "reason": "",
+   "sector": 1
+  },
+  {
+   "id": 4,
+   "machine": 1,
+   "state": "idle",
+   "start": 115,
+   "end": 123,
+   "origin": "Sensor simulado",
+   "reason": "",
+   "sector": 1
+  },
+  {
+   "id": 5,
+   "machine": 1,
+   "state": "production",
+   "start": 123,
+   "end": 213,
+   "origin": "Sensor simulado",
+   "reason": "",
+   "sector": 1
+  },
+  {
+   "id": 6,
+   "machine": 1,
+   "state": "stop",
+   "start": 213,
+   "end": 235,
+   "origin": "Sensor simulado",
+   "reason": "",
+   "sector": 1
+  },
+  {
+   "id": 7,
+   "machine": 1,
+   "state": "production",
+   "start": 235,
+   "end": 360,
+   "origin": "Sensor simulado",
+   "reason": "",
+   "sector": 1
+  },
+  {
+   "id": 8,
+   "machine": 1,
+   "state": "setup",
+   "start": 360,
+   "end": 384,
+   "origin": "Sensor simulado",
+   "reason": "",
+   "sector": 1
+  },
+  {
+   "id": 9,
+   "machine": 1,
+   "state": "production",
+   "start": 384,
+   "end": null,
+   "origin": "Sensor simulado",
+   "reason": "",
+   "sector": 1
+  },
+  {
+   "id": 10,
+   "machine": 2,
+   "state": "production",
+   "start": 0,
+   "end": 64,
+   "origin": "Sensor simulado",
+   "reason": "",
+   "sector": 1
+  },
+  {
+   "id": 11,
+   "machine": 2,
+   "state": "idle",
+   "start": 64,
+   "end": 72,
+   "origin": "Sensor simulado",
+   "reason": "",
+   "sector": 1
+  },
+  {
+   "id": 12,
+   "machine": 2,
+   "state": "production",
+   "start": 72,
+   "end": 162,
+   "origin": "Sensor simulado",
+   "reason": "",
+   "sector": 1
+  },
+  {
+   "id": 13,
+   "machine": 2,
+   "state": "stop",
+   "start": 162,
+   "end": 184,
+   "origin": "Sensor simulado",
+   "reason": "",
+   "sector": 1
+  },
+  {
+   "id": 14,
+   "machine": 2,
+   "state": "production",
+   "start": 184,
+   "end": 309,
+   "origin": "Sensor simulado",
+   "reason": "",
+   "sector": 1
+  },
+  {
+   "id": 15,
+   "machine": 2,
+   "state": "setup",
+   "start": 309,
+   "end": 333,
+   "origin": "Sensor simulado",
+   "reason": "",
+   "sector": 1
+  },
+  {
+   "id": 16,
+   "machine": 2,
+   "state": "production",
+   "start": 333,
+   "end": 428,
+   "origin": "Sensor simulado",
+   "reason": "",
+   "sector": 1
+  },
+  {
+   "id": 17,
+   "machine": 2,
+   "state": "idle",
+   "start": 428,
+   "end": 447,
+   "origin": "Sensor simulado",
+   "reason": "",
+   "sector": 1
+  },
+  {
+   "id": 18,
+   "machine": 2,
+   "state": "production",
+   "start": 447,
+   "end": null,
+   "origin": "Sensor simulado",
+   "reason": "",
+   "sector": 1
+  },
+  {
+   "id": 19,
+   "machine": 3,
+   "state": "production",
+   "start": 0,
+   "end": 90,
+   "origin": "Sensor simulado",
+   "reason": "",
+   "sector": 1
+  },
+  {
+   "id": 20,
+   "machine": 3,
+   "state": "stop",
+   "start": 90,
+   "end": 112,
+   "origin": "Sensor simulado",
+   "reason": "",
+   "sector": 1
+  },
+  {
+   "id": 21,
+   "machine": 3,
+   "state": "production",
+   "start": 112,
+   "end": 237,
+   "origin": "Sensor simulado",
+   "reason": "",
+   "sector": 1
+  },
+  {
+   "id": 22,
+   "machine": 3,
+   "state": "setup",
+   "start": 237,
+   "end": 261,
+   "origin": "Sensor simulado",
+   "reason": "",
+   "sector": 1
+  },
+  {
+   "id": 23,
+   "machine": 3,
+   "state": "production",
+   "start": 261,
+   "end": 356,
+   "origin": "Sensor simulado",
+   "reason": "",
+   "sector": 1
+  },
+  {
+   "id": 24,
+   "machine": 3,
+   "state": "idle",
+   "start": 356,
+   "end": 375,
+   "origin": "Sensor simulado",
+   "reason": "",
+   "sector": 1
+  },
+  {
+   "id": 25,
+   "machine": 3,
+   "state": "production",
+   "start": 375,
+   "end": 436,
+   "origin": "Sensor simulado",
+   "reason": "",
+   "sector": 1
+  },
+  {
+   "id": 26,
+   "machine": 3,
+   "state": "stop",
+   "start": 436,
+   "end": 450,
+   "origin": "Sensor simulado",
+   "reason": "",
+   "sector": 1
+  },
+  {
+   "id": 27,
+   "machine": 3,
+   "state": "production",
+   "start": 450,
+   "end": 462,
+   "origin": "Sensor simulado",
+   "reason": "",
+   "sector": 1
+  },
+  {
+   "id": 28,
+   "machine": 3,
+   "state": "stop",
+   "start": 462,
+   "end": null,
+   "origin": "Sensor simulado",
+   "reason": "",
+   "sector": 1
+  },
+  {
+   "id": 29,
+   "machine": 4,
+   "state": "production",
+   "start": 0,
+   "end": 125,
+   "origin": "Sensor simulado",
+   "reason": "",
+   "sector": 1
+  },
+  {
+   "id": 30,
+   "machine": 4,
+   "state": "setup",
+   "start": 125,
+   "end": 149,
+   "origin": "Sensor simulado",
+   "reason": "",
+   "sector": 1
+  },
+  {
+   "id": 31,
+   "machine": 4,
+   "state": "production",
+   "start": 149,
+   "end": 244,
+   "origin": "Sensor simulado",
+   "reason": "",
+   "sector": 1
+  },
+  {
+   "id": 32,
+   "machine": 4,
+   "state": "idle",
+   "start": 244,
+   "end": 263,
+   "origin": "Sensor simulado",
+   "reason": "",
+   "sector": 1
+  },
+  {
+   "id": 33,
+   "machine": 4,
+   "state": "production",
+   "start": 263,
+   "end": 324,
+   "origin": "Sensor simulado",
+   "reason": "",
+   "sector": 1
+  },
+  {
+   "id": 34,
+   "machine": 4,
+   "state": "stop",
+   "start": 324,
+   "end": 338,
+   "origin": "Sensor simulado",
+   "reason": "",
+   "sector": 1
+  },
+  {
+   "id": 35,
+   "machine": 4,
+   "state": "production",
+   "start": 338,
+   "end": null,
+   "origin": "Sensor simulado",
+   "reason": "",
+   "sector": 1
+  },
+  {
+   "id": 36,
+   "machine": 5,
+   "state": "setup",
+   "start": 0,
+   "end": 24,
+   "origin": "Sensor simulado",
+   "reason": "",
+   "sector": 2
+  },
+  {
+   "id": 37,
+   "machine": 5,
+   "state": "production",
+   "start": 24,
+   "end": 119,
+   "origin": "Sensor simulado",
+   "reason": "",
+   "sector": 2
+  },
+  {
+   "id": 38,
+   "machine": 5,
+   "state": "idle",
+   "start": 119,
+   "end": 138,
+   "origin": "Sensor simulado",
+   "reason": "",
+   "sector": 2
+  },
+  {
+   "id": 39,
+   "machine": 5,
+   "state": "production",
+   "start": 138,
+   "end": 199,
+   "origin": "Sensor simulado",
+   "reason": "",
+   "sector": 2
+  },
+  {
+   "id": 40,
+   "machine": 5,
+   "state": "stop",
+   "start": 199,
+   "end": 213,
+   "origin": "Sensor simulado",
+   "reason": "",
+   "sector": 2
+  },
+  {
+   "id": 41,
+   "machine": 5,
+   "state": "production",
+   "start": 213,
+   "end": 340,
+   "origin": "Sensor simulado",
+   "reason": "",
+   "sector": 2
+  },
+  {
+   "id": 42,
+   "machine": 5,
+   "state": "setup",
+   "start": 340,
+   "end": 356,
+   "origin": "Sensor simulado",
+   "reason": "",
+   "sector": 2
+  },
+  {
+   "id": 43,
+   "machine": 5,
+   "state": "production",
+   "start": 356,
+   "end": 422,
+   "origin": "Sensor simulado",
+   "reason": "",
+   "sector": 2
+  },
+  {
+   "id": 44,
+   "machine": 5,
+   "state": "idle",
+   "start": 422,
+   "end": 433,
+   "origin": "Sensor simulado",
+   "reason": "",
+   "sector": 2
+  },
+  {
+   "id": 45,
+   "machine": 5,
+   "state": "production",
+   "start": 433,
+   "end": null,
+   "origin": "Sensor simulado",
+   "reason": "",
+   "sector": 2
+  },
+  {
+   "id": 46,
+   "machine": 6,
+   "state": "idle",
+   "start": 0,
+   "end": 19,
+   "origin": "Sensor simulado",
+   "reason": "",
+   "sector": 2
+  },
+  {
+   "id": 47,
+   "machine": 6,
+   "state": "production",
+   "start": 19,
+   "end": 80,
+   "origin": "Sensor simulado",
+   "reason": "",
+   "sector": 2
+  },
+  {
+   "id": 48,
+   "machine": 6,
+   "state": "stop",
+   "start": 80,
+   "end": 94,
+   "origin": "Sensor simulado",
+   "reason": "",
+   "sector": 2
+  },
+  {
+   "id": 49,
+   "machine": 6,
+   "state": "production",
+   "start": 94,
+   "end": 221,
+   "origin": "Sensor simulado",
+   "reason": "",
+   "sector": 2
+  },
+  {
+   "id": 50,
+   "machine": 6,
+   "state": "setup",
+   "start": 221,
+   "end": 237,
+   "origin": "Sensor simulado",
+   "reason": "",
+   "sector": 2
+  },
+  {
+   "id": 51,
+   "machine": 6,
+   "state": "production",
+   "start": 237,
+   "end": 303,
+   "origin": "Sensor simulado",
+   "reason": "",
+   "sector": 2
+  },
+  {
+   "id": 52,
+   "machine": 6,
+   "state": "idle",
+   "start": 303,
+   "end": 314,
+   "origin": "Sensor simulado",
+   "reason": "",
+   "sector": 2
+  },
+  {
+   "id": 53,
+   "machine": 6,
+   "state": "production",
+   "start": 314,
+   "end": 406,
+   "origin": "Sensor simulado",
+   "reason": "",
+   "sector": 2
+  },
+  {
+   "id": 54,
+   "machine": 6,
+   "state": "stop",
+   "start": 406,
+   "end": 412,
+   "origin": "Sensor simulado",
+   "reason": "",
+   "sector": 2
+  },
+  {
+   "id": 55,
+   "machine": 6,
+   "state": "production",
+   "start": 412,
+   "end": 465,
+   "origin": "Sensor simulado",
+   "reason": "",
+   "sector": 2
+  },
+  {
+   "id": 56,
+   "machine": 6,
+   "state": "setup",
+   "start": 465,
+   "end": null,
+   "origin": "Sensor simulado",
+   "reason": "",
+   "sector": 2
+  },
+  {
+   "id": 57,
+   "machine": 7,
+   "state": "stop",
+   "start": 0,
+   "end": 14,
+   "origin": "Sensor simulado",
+   "reason": "",
+   "sector": 2
+  },
+  {
+   "id": 58,
+   "machine": 7,
+   "state": "production",
+   "start": 14,
+   "end": 141,
+   "origin": "Sensor simulado",
+   "reason": "",
+   "sector": 2
+  },
+  {
+   "id": 59,
+   "machine": 7,
+   "state": "setup",
+   "start": 141,
+   "end": 157,
+   "origin": "Sensor simulado",
+   "reason": "",
+   "sector": 2
+  },
+  {
+   "id": 60,
+   "machine": 7,
+   "state": "production",
+   "start": 157,
+   "end": 223,
+   "origin": "Sensor simulado",
+   "reason": "",
+   "sector": 2
+  },
+  {
+   "id": 61,
+   "machine": 7,
+   "state": "idle",
+   "start": 223,
+   "end": 234,
+   "origin": "Sensor simulado",
+   "reason": "",
+   "sector": 2
+  },
+  {
+   "id": 62,
+   "machine": 7,
+   "state": "production",
+   "start": 234,
+   "end": 326,
+   "origin": "Sensor simulado",
+   "reason": "",
+   "sector": 2
+  },
+  {
+   "id": 63,
+   "machine": 7,
+   "state": "stop",
+   "start": 326,
+   "end": 332,
+   "origin": "Sensor simulado",
+   "reason": "",
+   "sector": 2
+  },
+  {
+   "id": 64,
+   "machine": 7,
+   "state": "production",
+   "start": 332,
+   "end": 461,
+   "origin": "Sensor simulado",
+   "reason": "",
+   "sector": 2
+  },
+  {
+   "id": 65,
+   "machine": 7,
+   "state": "setup",
+   "start": 461,
+   "end": 466,
+   "origin": "Sensor simulado",
+   "reason": "",
+   "sector": 2
+  },
+  {
+   "id": 66,
+   "machine": 7,
+   "state": "production",
+   "start": 466,
+   "end": null,
+   "origin": "Sensor simulado",
+   "reason": "",
+   "sector": 2
+  },
+  {
+   "id": 67,
+   "machine": 8,
+   "state": "production",
+   "start": 0,
+   "end": 40,
+   "origin": "Sensor simulado",
+   "reason": "",
+   "sector": 2
+  },
+  {
+   "id": 68,
+   "machine": 8,
+   "state": "setup",
+   "start": 40,
+   "end": 56,
+   "origin": "Sensor simulado",
+   "reason": "",
+   "sector": 2
+  },
+  {
+   "id": 69,
+   "machine": 8,
+   "state": "production",
+   "start": 56,
+   "end": 122,
+   "origin": "Sensor simulado",
+   "reason": "",
+   "sector": 2
+  },
+  {
+   "id": 70,
+   "machine": 8,
+   "state": "idle",
+   "start": 122,
+   "end": 133,
+   "origin": "Sensor simulado",
+   "reason": "",
+   "sector": 2
+  },
+  {
+   "id": 71,
+   "machine": 8,
+   "state": "production",
+   "start": 133,
+   "end": 225,
+   "origin": "Sensor simulado",
+   "reason": "",
+   "sector": 2
+  },
+  {
+   "id": 72,
+   "machine": 8,
+   "state": "stop",
+   "start": 225,
+   "end": 231,
+   "origin": "Sensor simulado",
+   "reason": "",
+   "sector": 2
+  },
+  {
+   "id": 73,
+   "machine": 8,
+   "state": "production",
+   "start": 231,
+   "end": 360,
+   "origin": "Sensor simulado",
+   "reason": "",
+   "sector": 2
+  },
+  {
+   "id": 74,
+   "machine": 8,
+   "state": "setup",
+   "start": 360,
+   "end": 368,
+   "origin": "Sensor simulado",
+   "reason": "",
+   "sector": 2
+  },
+  {
+   "id": 75,
+   "machine": 8,
+   "state": "production",
+   "start": 368,
+   "end": 465,
+   "origin": "Sensor simulado",
+   "reason": "",
+   "sector": 2
+  },
+  {
+   "id": 76,
+   "machine": 8,
+   "state": "idle",
+   "start": 465,
+   "end": null,
+   "origin": "Sensor simulado",
+   "reason": "",
+   "sector": 2
+  },
+  {
+   "id": 77,
+   "machine": 9,
+   "state": "production",
+   "start": 0,
+   "end": 66,
+   "origin": "Sensor simulado",
+   "reason": "",
+   "sector": 3
+  },
+  {
+   "id": 78,
+   "machine": 9,
+   "state": "idle",
+   "start": 66,
+   "end": 77,
+   "origin": "Sensor simulado",
+   "reason": "",
+   "sector": 3
+  },
+  {
+   "id": 79,
+   "machine": 9,
+   "state": "production",
+   "start": 77,
+   "end": 169,
+   "origin": "Sensor simulado",
+   "reason": "",
+   "sector": 3
+  },
+  {
+   "id": 80,
+   "machine": 9,
+   "state": "stop",
+   "start": 169,
+   "end": 175,
+   "origin": "Sensor simulado",
+   "reason": "",
+   "sector": 3
+  },
+  {
+   "id": 81,
+   "machine": 9,
+   "state": "production",
+   "start": 175,
+   "end": 304,
+   "origin": "Sensor simulado",
+   "reason": "",
+   "sector": 3
+  },
+  {
+   "id": 82,
+   "machine": 9,
+   "state": "setup",
+   "start": 304,
+   "end": 312,
+   "origin": "Sensor simulado",
+   "reason": "",
+   "sector": 3
+  },
+  {
+   "id": 83,
+   "machine": 9,
+   "state": "production",
+   "start": 312,
+   "end": 409,
+   "origin": "Sensor simulado",
+   "reason": "",
+   "sector": 3
+  },
+  {
+   "id": 84,
+   "machine": 9,
+   "state": "idle",
+   "start": 409,
+   "end": 431,
+   "origin": "Sensor simulado",
+   "reason": "",
+   "sector": 3
+  },
+  {
+   "id": 85,
+   "machine": 9,
+   "state": "production",
+   "start": 431,
+   "end": null,
+   "origin": "Sensor simulado",
+   "reason": "",
+   "sector": 3
+  },
+  {
+   "id": 86,
+   "machine": 10,
+   "state": "production",
+   "start": 0,
+   "end": 92,
+   "origin": "Sensor simulado",
+   "reason": "",
+   "sector": 3
+  },
+  {
+   "id": 87,
+   "machine": 10,
+   "state": "stop",
+   "start": 92,
+   "end": 98,
+   "origin": "Sensor simulado",
+   "reason": "",
+   "sector": 3
+  },
+  {
+   "id": 88,
+   "machine": 10,
+   "state": "production",
+   "start": 98,
+   "end": 227,
+   "origin": "Sensor simulado",
+   "reason": "",
+   "sector": 3
+  },
+  {
+   "id": 89,
+   "machine": 10,
+   "state": "setup",
+   "start": 227,
+   "end": 235,
+   "origin": "Sensor simulado",
+   "reason": "",
+   "sector": 3
+  },
+  {
+   "id": 90,
+   "machine": 10,
+   "state": "production",
+   "start": 235,
+   "end": 332,
+   "origin": "Sensor simulado",
+   "reason": "",
+   "sector": 3
+  },
+  {
+   "id": 91,
+   "machine": 10,
+   "state": "idle",
+   "start": 332,
+   "end": 354,
+   "origin": "Sensor simulado",
+   "reason": "",
+   "sector": 3
+  },
+  {
+   "id": 92,
+   "machine": 10,
+   "state": "production",
+   "start": 354,
+   "end": 417,
+   "origin": "Sensor simulado",
+   "reason": "",
+   "sector": 3
+  },
+  {
+   "id": 93,
+   "machine": 10,
+   "state": "stop",
+   "start": 417,
+   "end": 434,
+   "origin": "Sensor simulado",
+   "reason": "",
+   "sector": 3
+  },
+  {
+   "id": 94,
+   "machine": 10,
+   "state": "production",
+   "start": 434,
+   "end": null,
+   "origin": "Sensor simulado",
+   "reason": "",
+   "sector": 3
+  },
+  {
+   "id": 95,
+   "machine": 11,
+   "state": "production",
+   "start": 0,
+   "end": 129,
+   "origin": "Sensor simulado",
+   "reason": "",
+   "sector": 3
+  },
+  {
+   "id": 96,
+   "machine": 11,
+   "state": "setup",
+   "start": 129,
+   "end": 137,
+   "origin": "Sensor simulado",
+   "reason": "",
+   "sector": 3
+  },
+  {
+   "id": 97,
+   "machine": 11,
+   "state": "production",
+   "start": 137,
+   "end": 234,
+   "origin": "Sensor simulado",
+   "reason": "",
+   "sector": 3
+  },
+  {
+   "id": 98,
+   "machine": 11,
+   "state": "idle",
+   "start": 234,
+   "end": 256,
+   "origin": "Sensor simulado",
+   "reason": "",
+   "sector": 3
+  },
+  {
+   "id": 99,
+   "machine": 11,
+   "state": "production",
+   "start": 256,
+   "end": 319,
+   "origin": "Sensor simulado",
+   "reason": "",
+   "sector": 3
+  },
+  {
+   "id": 100,
+   "machine": 11,
+   "state": "stop",
+   "start": 319,
+   "end": 336,
+   "origin": "Sensor simulado",
+   "reason": "",
+   "sector": 3
+  },
+  {
+   "id": 101,
+   "machine": 11,
+   "state": "production",
+   "start": 336,
+   "end": 467,
+   "origin": "Sensor simulado",
+   "reason": "",
+   "sector": 3
+  },
+  {
+   "id": 102,
+   "machine": 11,
+   "state": "setup",
+   "start": 467,
+   "end": 470,
+   "origin": "Sensor simulado",
+   "reason": "",
+   "sector": 3
+  },
+  {
+   "id": 103,
+   "machine": 11,
+   "state": "production",
+   "start": 470,
+   "end": null,
+   "origin": "Sensor simulado",
+   "reason": "",
+   "sector": 3
+  },
+  {
+   "id": 104,
+   "machine": 12,
+   "state": "setup",
+   "start": 0,
+   "end": 8,
+   "origin": "Sensor simulado",
+   "reason": "",
+   "sector": 3
+  },
+  {
+   "id": 105,
+   "machine": 12,
+   "state": "production",
+   "start": 8,
+   "end": 105,
+   "origin": "Sensor simulado",
+   "reason": "",
+   "sector": 3
+  },
+  {
+   "id": 106,
+   "machine": 12,
+   "state": "idle",
+   "start": 105,
+   "end": 127,
+   "origin": "Sensor simulado",
+   "reason": "",
+   "sector": 3
+  },
+  {
+   "id": 107,
+   "machine": 12,
+   "state": "production",
+   "start": 127,
+   "end": 190,
+   "origin": "Sensor simulado",
+   "reason": "",
+   "sector": 3
+  },
+  {
+   "id": 108,
+   "machine": 12,
+   "state": "stop",
+   "start": 190,
+   "end": 207,
+   "origin": "Sensor simulado",
+   "reason": "",
+   "sector": 3
+  },
+  {
+   "id": 109,
+   "machine": 12,
+   "state": "production",
+   "start": 207,
+   "end": 338,
+   "origin": "Sensor simulado",
+   "reason": "",
+   "sector": 3
+  },
+  {
+   "id": 110,
+   "machine": 12,
+   "state": "setup",
+   "start": 338,
+   "end": 357,
+   "origin": "Sensor simulado",
+   "reason": "",
+   "sector": 3
+  },
+  {
+   "id": 111,
+   "machine": 12,
+   "state": "production",
+   "start": 357,
+   "end": 425,
+   "origin": "Sensor simulado",
+   "reason": "",
+   "sector": 3
+  },
+  {
+   "id": 112,
+   "machine": 12,
+   "state": "idle",
+   "start": 425,
+   "end": 439,
+   "origin": "Sensor simulado",
+   "reason": "",
+   "sector": 3
+  },
+  {
+   "id": 113,
+   "machine": 12,
+   "state": "production",
+   "start": 439,
+   "end": 471,
+   "origin": "Sensor simulado",
+   "reason": "",
+   "sector": 3
+  },
+  {
+   "id": 114,
+   "machine": 12,
+   "state": "setup",
+   "start": 471,
+   "end": null,
+   "origin": "Sensor simulado",
+   "reason": "",
+   "sector": 3
+  }
+ ],
+ "alerts": [],
+ "sim": {
+  "id": 1,
+  "now": 480,
+  "step": 0,
+  "running": false,
+  "speed": 1,
+  "scenario": false
+ }
+}

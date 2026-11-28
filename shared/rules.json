@@ -1,0 +1,35 @@
+{
+  "states": ["production", "stop", "setup", "idle"],
+  "limits": {
+    "stop": 5,
+    "setup": 18,
+    "idle": 20
+  },
+  "target": 65,
+  "window": 60,
+  "speeds": [1, 4, 12],
+  "cycle": [
+    "production",
+    "production",
+    "setup",
+    "production",
+    "stop",
+    "production",
+    "idle"
+  ],
+  "scenario": [
+    {
+      "step": 2,
+      "machine": 1,
+      "state": "stop",
+      "reason": "Interrupção do ciclo CNC"
+    },
+    {
+      "step": 4,
+      "machine": 2,
+      "state": "setup",
+      "reason": "Troca de ferramenta"
+    }
+  ],
+  "scenarioEnd": 14
+}
